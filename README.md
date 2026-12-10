@@ -94,9 +94,11 @@ $$
 
 2. Создайте виртуальное окружение и активируйте его:
    ```bash
-   4. python -m venv venv
+   python -m venv venv
+   
    # Windows:
    venv\Scripts\activate
+   
    # Linux/Mac:
    source venv/bin/activate
    ```
