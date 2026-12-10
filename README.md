@@ -74,23 +74,23 @@ $$
    cd wavesim-98
 
 2. Создайте виртуальное окружение и активируйте его:
-```bash
+   ```bash
    4. python -m venv venv
    # Windows:
    venv\Scripts\activate
    # Linux/Mac:
    source venv/bin/activate
-```
+   ```
 
 3. Установите зависимости:
-```bash
+   ```bash
    pip install -r requirements.txt
-```
+   ```
 
 4. (Опционально) Сгенерируйте иконку для программы:
-```bash
+   ```bash
    python generate_icon.py
-```
+   ```
 
 5. Запустите симулятор:
    ```bash
