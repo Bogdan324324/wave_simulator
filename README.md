@@ -70,7 +70,7 @@ $$
 
 1. Клонируйте репозиторий:
    ```bash
-   [git https://github.com/Bogdan324324/wave_simulator.git
+   git clone https://github.com/Bogdan324324/wave_simulator.git
    
    cd wavesim-98
 
