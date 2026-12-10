@@ -80,14 +80,17 @@ $$
 venv\Scripts\activate
 # Linux/Mac:
 source venv/bin/activate
+```
 
 3. Установите зависимости:
 ```bash
 pip install -r requirements.txt
+```
 
 4. (Опционально) Сгенерируйте иконку для программы:
 ```bash
 python generate_icon.py
+```
 
 5. Запустите симулятор:
 python main.py
