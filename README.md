@@ -70,7 +70,7 @@ $$
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/ВАШ_НИКНЕЙМ/wavesim-98.git
+   [git https://github.com/Bogdan324324/wave_simulator.git
    cd wavesim-98
 
 2. Создайте виртуальное окружение и активируйте его:
