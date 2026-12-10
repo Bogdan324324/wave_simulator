@@ -44,7 +44,7 @@ $$
 \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} \approx \frac{u_{i+1,j}^n - 2u_{i,j}^n + u_{i-1,j}^n}{\Delta x^2} + \frac{u_{i,j+1}^n - 2u_{i,j}^n + u_{i,j-1}^n}{\Delta y^2}
 $$
 
-*(Для простоты считаем $\Delta x$ = $\Delta y$)*.
+*(Для простоты считаем $Delta x$ = $Delta y$)*.
 
 Подставляя эти аппроксимации в исходное уравнение, получаем **явную конечно-разностную схему** (шаблон "крест"):
 
